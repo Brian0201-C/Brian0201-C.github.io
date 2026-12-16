@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College-Town Home Sales · Han-Wei (Brian) Chou</title>
+  <meta name="description" content="Case study: an interactive website answering ten business questions about 35,442 college-town home sales.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313294b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EB%3C/text%3E%3Ccircle cx='24.5' cy='21' r='2' fill='%23e84a27'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Brian Chou<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project-hero">
+      <div class="wrap">
+        <a class="crumb" href="../#work">← All work</a><br>
+        <span class="eyebrow">Data analytics · BDI 475 · Fall 2026</span>
+        <h1>College-Town Home Sales: Ten Questions Answered</h1>
+        <p class="lede">An interactive website that answers ten business questions about 35,442 home sales around 11 university campuses, in 18 cities across 11 states. Every number on the site is computed in the browser from the dataset.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://brian0201-c.github.io/campustown-home-sales-site/">Open the live site ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Brian0201-C/campustown-home-sales-site">View the code on GitHub</a>
+        </div>
+        <dl class="meta">
+          <div><dt>Course</dt><dd>BDI 475, University of Illinois Urbana-Champaign</dd></div>
+          <div><dt>Type</dt><dd>Individual course project</dd></div>
+          <div><dt>My role</dt><dd>Set the data rules, directed the coding agent, checked every answer</dd></div>
+          <div><dt>Tools</dt><dd>Python (pandas), HTML, CSS, JavaScript, ECharts, Leaflet, Claude Code</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <figure class="shot">
+          <img src="../assets/work/home-sales-hero.jpg" alt="Home page of the College-Town Home Sales website: a dark header reading Ten questions about buying a home in a college town, with four key numbers" width="1600" height="1000">
+          <figcaption>The home page opens with the scope of the data and four key numbers.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <h2>The questions</h2>
+          <p>The project asked which college towns are the most expensive, how much a few extreme sales distort averages, how prices changed from 2024 to 2025, which campus areas sell fastest and where property tax is heaviest. Three more questions depend on settings a visitor chooses, such as a number of bedrooms, a price range or a budget, so the site lets you change them and see the answer update.</p>
+
+          <h2>What I found</h2>
+        </div>
+        <ul class="findings">
+          <li><strong>$889,000</strong><span>Median sale price in Davis, CA, the highest of the 18 cities. Urbana, IL is the lowest at $229,900.</span></li>
+          <li><strong>32.8%</strong><span>How far the mean price in Athens, GA sits above its median, the largest gap, pulled up by a single $81.5 million sale.</span></li>
+          <li><strong>7 days</strong><span>Median days on market around Illinois, Michigan, Virginia and Wisconsin–Madison, the fastest areas. Georgia is the slowest at 27 days.</span></li>
+          <li><strong>1.93%</strong><span>Annual property tax as a share of sale price around the University of Illinois, the highest of the 11 campus areas.</span></li>
+        </ul>
+
+        <div class="shot-pair">
+          <figure class="shot">
+            <img src="../assets/work/home-sales-q1.jpg" alt="Bar chart of median sale price by city, with Davis, CA highlighted at $889,000 and Urbana, IL lowest at $229,900" loading="lazy" width="1400" height="1141">
+            <figcaption>Q1: median sale price by city, with the answer highlighted.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="../assets/work/home-sales-map.jpg" alt="Map of the United States with circles sized by the number of sales in each college town" loading="lazy" width="692" height="827">
+            <figcaption>In the Explore section, clicking a city on the map filters every chart and table to it.</figcaption>
+          </figure>
+        </div>
+
+        <div class="prose">
+          <h2>What I did</h2>
+          <ul>
+            <li><b>Set the data rules first.</b> Only sales from $10,000 to $5,000,000 count toward prices, and days on market are measured only when both the list date and the contract date exist. A blank date is not zero days, and treating it as zero would make some areas look much faster than they are.</li>
+            <li><b>Directed a coding agent in rounds.</b> I built the site with Claude Code on the web (Claude Opus 5.5). Before each round I approved a plan, then reviewed the result in screenshots and on my phone and asked for changes.</li>
+            <li><b>Checked every answer twice.</b> The ten answers are computed in JavaScript for the site and again, independently, in pandas. A script compares the two, and every number matched.</li>
+            <li><b>Made it explorable.</b> An Explore section lets visitors filter by area, year, bedrooms, price, living area and home features, and see key numbers, a map, a price distribution, a side-by-side comparison and a sortable table update together. The settings are saved in the page address, so a copied link opens the same view.</li>
+          </ul>
+
+          <h2>What I learned</h2>
+          <p>Working with a coding agent changed my role. Instead of writing every line, I spent my time framing the questions, checking whether the numbers made sense and deciding how the site should work. It was not hands-off: the agent's first pandas script crashed on one question, its first map used tiles that required an API key, and the table was too wide on a phone. Reviewing screenshots and comparing answers caught each problem before it reached the live site.</p>
+          <p>For a quick one-off analysis I would still open a notebook. For something other people need to explore, a website was worth the extra effort.</p>
+
+          <h2>Credits</h2>
+          <p class="note">Data: College-town home sales dataset, version 1.0 (2026), University of Illinois–Deloitte Foundation Center for Business Emerging Technologies, collected March 2026. Charts by ECharts, map by Leaflet with Esri tiles. The site was built from the BDI 475 course starter template.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Han-Wei (Brian) Chou</span>
+      <span>Built with Claude Code · <a href="https://github.com/Brian0201-C">GitHub</a></span>
+    </div>
+  </footer>
+</body>
+</html>
