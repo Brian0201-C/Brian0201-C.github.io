@@ -227,3 +227,10 @@ section { padding-block: clamp(48px, 8vw, 88px); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Landscape photos span two columns on wider screens */
+.gallery li.wide img { aspect-ratio: 4 / 3; object-position: center 65%; }
+@media (min-width: 600px) {
+  .gallery li.wide { grid-column: span 2; }
+  .gallery li.wide img { aspect-ratio: 3 / 2; }
+}
