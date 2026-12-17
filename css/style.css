@@ -234,3 +234,35 @@ section { padding-block: clamp(48px, 8vw, 88px); }
   .gallery li.wide { grid-column: span 2; }
   .gallery li.wide img { aspect-ratio: 3 / 2; }
 }
+
+/* Simple bar charts drawn with HTML */
+.chart { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 28px 0; }
+.chart h3 { font-size: 19px; margin-bottom: 4px; }
+.chart .sub { color: var(--muted); font-size: 14.5px; margin-bottom: 16px; }
+.bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bars li { display: grid; grid-template-columns: 7.5em 1fr 3.6em; align-items: center; gap: 12px; font-size: 15px; }
+.bars .track { background: #efebe3; border-radius: 6px; height: 22px; overflow: hidden; }
+.bars .fill { background: var(--navy); height: 100%; border-radius: 6px; }
+.bars .fill.alt { background: var(--orange); }
+.bars b { text-align: right; font-variant-numeric: tabular-nums; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--ink-soft); margin: 0 0 14px; padding: 0; list-style: none; }
+.legend span { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--navy); margin-right: 6px; vertical-align: -1px; }
+.legend .o { background: var(--orange); }
+.bars.pair li { grid-template-columns: 7.5em 1fr; }
+.bars.pair .rows { display: grid; gap: 4px; }
+.bars.pair .row { display: grid; grid-template-columns: 1fr 3.6em; gap: 12px; align-items: center; }
+.bars.pair .track { height: 16px; }
+
+.table-wrap { overflow-x: auto; margin: 20px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+table.data { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
+table.data th, table.data td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+table.data thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; background: #faf8f4; }
+table.data td.num, table.data th.num { text-align: right; }
+table.data tr.sig td { font-weight: 600; }
+table.data tr:last-child td { border-bottom: 0; }
+@media (max-width: 520px) { .bars li { grid-template-columns: 6em 1fr 3.2em; font-size: 14px; } .bars.pair li { grid-template-columns: 6em 1fr; } }
+@media (max-width: 520px) {
+  table.data { font-size: 13.5px; }
+  table.data th, table.data td { padding: 9px 8px; }
+  table.data thead th { font-size: 11px; letter-spacing: .02em; }
+}
