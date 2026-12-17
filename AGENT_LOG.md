@@ -30,3 +30,13 @@ A record of the coding agent sessions used to build this site.
   - Rendered the BADM 554 and BDI 513 slides as images so the work shows on the page. Both use public data.
   - Kept the AWG page to questions, methods and the type of recommendations, with no client figures or slides.
   - Used only the two charts my group made for the Kanpai page, not the company's logos or photos.
+
+## Session 1, continued: design round 2 (2026-12-17)
+
+- **What I asked for:** larger text, Illinois Blue and Orange colors, a dark mode, work grouped by category, my photo as a profile picture, and the Kanpai slides with my part described.
+- **What the agent did:**
+  - Raised the body text and every small label to larger sizes.
+  - Switched headings and accents to Illinois Blue (#13294B) and Illinois Orange (#FF5F05), using the darker Altgeld orange (#C84113) for small orange text so it stays readable.
+  - Added a dark mode that follows the device's setting.
+  - Grouped the eight work items into Data and analytics, Business strategy and research, and Leadership and photography.
+  - Added my business strategy analysis and strategy matrix to the Kanpai page. Two of my slides still had template placeholder text and the matrix slide had a stray label, so the page explains that work in text instead of showing those slides.
