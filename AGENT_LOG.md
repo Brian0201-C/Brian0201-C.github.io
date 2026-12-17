@@ -12,3 +12,12 @@ A record of the coding agent sessions used to build this site.
   - Took screenshots of my BDI 475 site for its project page, and used the numbers from that project's own answer file.
   - Resized the photos and saved them without location metadata.
   - Left out a group photo until the people in it agree to be posted, and checked which project files are safe to publish before adding them.
+
+## Session 1, continued: 2026-12-17
+
+- **What I gave the agent:** my undergraduate thesis (Word file, kept out of the repository), my LinkedIn address, and the month each photo was taken.
+- **What the agent did:**
+  - Added a page summarizing my thesis in English, with charts and a regression table redrawn from the thesis tables. Figures the thesis quoted from other sources were left out.
+  - Added month and place captions to the photo gallery and the November photo, after I confirmed the people in it agreed.
+  - Added LinkedIn links to the home page, the About page and the footer.
+  - Moved the site onto this repository as a branch for me to review and merge.
