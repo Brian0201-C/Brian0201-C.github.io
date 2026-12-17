@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illinois Industry Screening · Han-Wei (Brian) Chou</title>
+  <meta name="description" content="Team data warehouse project: screening Illinois industries for small-business support with BDS, QCEW and ABS data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313294b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EB%3C/text%3E%3Ccircle cx='24.5' cy='21' r='2' fill='%23e84a27'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Brian Chou<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project-hero">
+      <div class="wrap">
+        <a class="crumb" href="../#work">← All work</a><br>
+        <span class="eyebrow">Data engineering · BADM 554 · Fall 2026</span>
+        <h1>Which Illinois Industries Should Get Small-Business Support First?</h1>
+        <p class="lede">A team project that joined three federal datasets into one verified data warehouse, then used it to screen Illinois industries for a state economic development agency.</p>
+        <dl class="meta">
+          <div><dt>Course</dt><dd>BADM 554, University of Illinois Urbana-Champaign</dd></div>
+          <div><dt>Team</dt><dd>AN1 Team 04: Vishu Chauhan, Yun-Tse “Morris” Lee and me</dd></div>
+          <div><dt>My part</dt><dd>ABS data pipeline, industry dimension, BigQuery deployment and cost and performance evidence</dd></div>
+          <div><dt>Tools</dt><dd>Python, SQL, DuckDB, BigQuery, Parquet</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="prose">
+          <h2>The question</h2>
+          <p>Our stakeholder was the Small Business Program Director at a state economic development agency. The question: <i>which Illinois industries should receive priority small-business support, based on observed job-creation and employment-growth signals?</i> We framed the answer as a screening step that tells the agency which sectors to assess first, not as a funding decision.</p>
+
+          <h2>What we found</h2>
+        </div>
+        <ul class="findings">
+          <li><strong>+34,731</strong><span>jobs added in Health care and social assistance from 2022 to 2023 (QCEW), the largest gain among qualifying sectors.</span></li>
+          <li><strong>+21,154</strong><span>jobs added in Accommodation and food services, ranked second.</span></li>
+          <li><strong>14 of 19</strong><span>Illinois sectors passed our rule: both BDS net job creation and QCEW employment growth had to be positive.</span></li>
+          <li><strong>110 / 110</strong><span>independent verification checks passed on the final warehouse.</span></li>
+        </ul>
+        <div class="prose">
+          <h2>How we built it</h2>
+          <ul>
+            <li><b>Three federal sources, one key.</b> Each member built one pipeline: BDS (Census job flows), QCEW (BLS employment) and ABS (Census business survey). All three meet in a star schema on Illinois × two-digit NAICS sector × 2023, with one fact table of 19 rows and 27 columns and three dimension tables.</li>
+            <li><b>A decision rule that needs two sources to agree.</b> A sector qualifies only if both BDS net job creation and QCEW employment growth are positive. Qualifying sectors are then ranked by absolute employment change, because the stakeholder cares about how many more people are working.</li>
+            <li><b>Checks that could fail, and did.</b> Our earlier CSV export held only 14 of 19 sectors. The five missing sectors included the two that now rank first and second, so the export would have pointed the agency to the wrong industries. We now write the CSV from the warehouse inside the build and compare every value, and all 513 values match.</li>
+          </ul>
+
+          <h2>My part</h2>
+          <p>I built the pipeline for the Annual Business Survey (ABS), prepared the industry dimension input and contributed the BigQuery deployment and its cost and performance evidence. The team compared a relational design with other storage options and chose a relational star schema, because reconciling three sources needs strict keys and checks.</p>
+
+          <h2>What I learned</h2>
+          <p>The most important result was not a chart but a missing-data check. Five sectors silently dropping out of an export changed the answer to the stakeholder's question. Data quality is a safeguard for the business decision, not just a technical step.</p>
+        </div>
+
+        <div class="prose"><h2>The final presentation</h2><p>The six main slides of our final deck. Select a slide to open it full size.</p></div>
+        <ul class="slides">
+          <li><figure><a href="../assets/work/badm554-slide-1.jpg"><img src="../assets/work/badm554-slide-1.jpg" alt="Slide 1: the stakeholder, the question and the export problem" loading="lazy" width="1600" height="900"></a><figcaption>Slide 1: the stakeholder, the question and the export problem</figcaption></figure></li>
+          <li><figure><a href="../assets/work/badm554-slide-2.jpg"><img src="../assets/work/badm554-slide-2.jpg" alt="Slide 2: Health care and Accommodation &amp; food lead 2023 job gains" loading="lazy" width="1600" height="900"></a><figcaption>Slide 2: Health care and Accommodation &amp; food lead 2023 job gains</figcaption></figure></li>
+          <li><figure><a href="../assets/work/badm554-slide-3.jpg"><img src="../assets/work/badm554-slide-3.jpg" alt="Slide 3: three federal sources joined on one key" loading="lazy" width="1600" height="900"></a><figcaption>Slide 3: three federal sources joined on one key</figcaption></figure></li>
+          <li><figure><a href="../assets/work/badm554-slide-4.jpg"><img src="../assets/work/badm554-slide-4.jpg" alt="Slide 4: the value check that failed and how we fixed it" loading="lazy" width="1600" height="900"></a><figcaption>Slide 4: the value check that failed and how we fixed it</figcaption></figure></li>
+          <li><figure><a href="../assets/work/badm554-slide-5.jpg"><img src="../assets/work/badm554-slide-5.jpg" alt="Slide 5: fixing the export restored the two top sectors" loading="lazy" width="1600" height="900"></a><figcaption>Slide 5: fixing the export restored the two top sectors</figcaption></figure></li>
+          <li><figure><a href="../assets/work/badm554-slide-6.jpg"><img src="../assets/work/badm554-slide-6.jpg" alt="Slide 6: recommendation: screen sectors, don't fund them automatically" loading="lazy" width="1600" height="900"></a><figcaption>Slide 6: recommendation: screen sectors, don't fund them automatically</figcaption></figure></li>
+        </ul>
+
+        <div class="prose">
+          <h2>Credits</h2>
+          <p class="note">Team project by Vishu Chauhan, Yun-Tse “Morris” Lee and Han-Wei Chou. Data: U.S. Census Bureau Business Dynamics Statistics (BDS) and Annual Business Survey (ABS), and U.S. Bureau of Labor Statistics Quarterly Census of Employment and Wages (QCEW), Illinois, 2023. As recorded in our deck, the team used ChatGPT for much of the code, with every result re-run and checked, and the deck was built with Claude Code.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Han-Wei (Brian) Chou</span>
+      <span><a href="https://www.linkedin.com/in/hanwei-chou-0201brian/">LinkedIn</a> · <a href="https://github.com/Brian0201-C">GitHub</a> · Built with Claude Code</span>
+    </div>
+  </footer>
+</body>
+</html>

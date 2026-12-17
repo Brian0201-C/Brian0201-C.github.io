@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private-Label Pricing for AWG · Han-Wei (Brian) Chou</title>
+  <meta name="description" content="Client project with a grocery wholesaler: private-label price gaps, cost pass-through and price elasticity methods.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2313294b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EB%3C/text%3E%3Ccircle cx='24.5' cy='21' r='2' fill='%23e84a27'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">Brian Chou<span>.</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../#work">Work</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="project-hero">
+      <div class="wrap">
+        <a class="crumb" href="../#work">← All work</a><br>
+        <span class="eyebrow">Pricing analytics · Client project · BADM 550 · Fall 2026</span>
+        <h1>Private-Label Pricing for a Grocery Wholesaler</h1>
+        <p class="lede">A client project with AWG, a grocery wholesaler that supplies member stores. As team lead, I worked with three classmates to study how AWG prices its Best Choice private-label products in beverages and breakfast foods.</p>
+        <dl class="meta">
+          <div><dt>Course</dt><dd>BADM 550, University of Illinois Urbana-Champaign</dd></div>
+          <div><dt>Team</dt><dd>Han-Wei Chou (team lead), Yichun Guo, Junde Li and Yufan Xi</dd></div>
+          <div><dt>My part</dt><dd>Led the team, estimated own-price elasticity, covered coffee, creamers and tea, and assembled our first deck</dd></div>
+          <div><dt>Categories</dt><dd>Cereals and breakfast, cocoa, coffee and creamers, juices, tea, water, soft drinks and mixes</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="prose">
+          <p class="note">AWG's data and results are confidential, so this page describes the questions, methods and type of recommendations, without the client's figures.</p>
+
+          <h2>Three questions</h2>
+        </div>
+        <ul class="steps">
+          <li><b>Price positioning</b><span>How far below the matched national brand does each Best Choice item sit, by category and by shelf?</span></li>
+          <li><b>Cost pass-through</b><span>When AWG's list cost changes, how often does the suggested shelf price move in the same quarter, and does that differ for cost increases and cost cuts?</span></li>
+          <li><b>Price sensitivity</b><span>When the suggested shelf price rises, how much do member stores' orders change?</span></li>
+        </ul>
+        <div class="prose">
+          <h2>How we measured it</h2>
+          <ul>
+            <li><b>Price gap.</b> For each Best Choice item, we took its median gap to the national brand across quarters, with prices adjusted for pack size. We then took the median across items in each category and shelf, and grouped items into gap bands.</li>
+            <li><b>Pass-through.</b> A list-cost change of at least 1% qualified. We counted a shelf-price move of at least 1% in the same quarter-to-quarter transition, separately for cost increases and cost cuts.</li>
+            <li><b>Elasticity.</b> Using eligible price changes and cases shipped to member stores, we estimated own-price elasticity with 95% intervals. We reported an estimate only when it passed our reliability checks, and described it as an association, not a cause.</li>
+          </ul>
+
+          <h2>What we recommended</h2>
+          <ul>
+            <li>Review the shelf price targets where the gap to the national brand is unusually small or unusually large.</li>
+            <li>Check whether keeping shelf prices unchanged when costs fall is a deliberate margin choice.</li>
+            <li>Run a limited pricing test in the categories where orders responded most to price, and track both store orders and margins before expanding it.</li>
+          </ul>
+
+          <h2>What I learned</h2>
+          <p>Leading a four-person team on a real client project meant splitting the analysis so each person owned a piece, then making the pieces fit one story for the client. The course had us build and test our notebooks on a synthetic version of the data first, then map them to AWG's real columns. Working that way made me focus on framing the question and judging the output, not just writing code.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Han-Wei (Brian) Chou</span>
+      <span><a href="https://www.linkedin.com/in/hanwei-chou-0201brian/">LinkedIn</a> · <a href="https://github.com/Brian0201-C">GitHub</a> · Built with Claude Code</span>
+    </div>
+  </footer>
+</body>
+</html>
