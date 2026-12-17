@@ -21,3 +21,12 @@ A record of the coding agent sessions used to build this site.
   - Added month and place captions to the photo gallery and the November photo, after I confirmed the people in it agreed.
   - Added LinkedIn links to the home page, the About page and the footer.
   - Moved the site onto this repository as a branch for me to review and merge.
+
+## Session 1, continued: adding team projects (2026-12-17)
+
+- **What I gave the agent:** final decks for BADM 554, BDI 513 and the AWG client project, and a group report on Kanpai Group (kept out of the repository).
+- **What the agent did:**
+  - Added a page for each project, with my role and my teammates credited.
+  - Rendered the BADM 554 and BDI 513 slides as images so the work shows on the page. Both use public data.
+  - Kept the AWG page to questions, methods and the type of recommendations, with no client figures or slides.
+  - Used only the two charts my group made for the Kanpai page, not the company's logos or photos.
