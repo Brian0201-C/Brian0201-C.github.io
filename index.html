@@ -27,6 +27,8 @@
   <main id="main">
     <section class="hero">
       <div class="wrap">
+        <div class="hero-top">
+        <div>
         <span class="eyebrow">Han-Wei (Brian) Chou · MSBA student</span>
         <h1>Hi, I'm Brian. I use data to help people make <em>better business decisions.</em></h1>
         <p class="lede">I'm a Master of Science in Business Analytics student at the Gies College of Business, University of Illinois Urbana-Champaign. Before Illinois, I studied sociology at Fu Jen Catholic University in Taiwan and kept the client, inventory and sales records for a manufacturing company as an administrative assistant.</p>
@@ -34,6 +36,9 @@
           <a class="btn btn-primary" href="#work">See my work</a>
           <a class="btn btn-ghost" href="mailto:hanweic3@illinois.edu">Email me</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/hanwei-chou-0201brian/">LinkedIn</a>
+        </div>
+        </div>
+        <img class="headshot" src="assets/brian-chou.jpg" alt="Portrait of Han-Wei (Brian) Chou" width="720" height="720">
         </div>
         <ul class="facts">
           <li><b>Studying</b><span>M.S. in Business Analytics, Gies College of Business</span></li>
@@ -49,7 +54,14 @@
           <h2>Selected work</h2>
           <p>Each page shows the work itself, the part I played and what I took away from it.</p>
         </div>
-        <div class="grid">
+        <ul class="jump" aria-label="Work categories">
+          <li><a href="#analytics">Data &amp; analytics</a></li>
+          <li><a href="#strategy">Business strategy &amp; research</a></li>
+          <li><a href="#beyond">Leadership &amp; photography</a></li>
+        </ul>
+        <div class="group" id="analytics">
+          <div class="group-head"><h3>Data &amp; analytics</h3><p>Turning data into answers a business can act on.</p></div>
+          <div class="grid">
           <a class="card" href="work/college-town-home-sales.html">
             <div class="card-media"><img src="assets/work/home-sales-hero.jpg" alt="Home page of the College-Town Home Sales website, with key numbers for 35,442 sales" loading="lazy" width="1600" height="1000"></div>
             <div class="card-body">
@@ -68,15 +80,6 @@
               <span class="more">Read the case study →</span>
             </div>
           </a>
-          <a class="card" href="work/jpmorgan-ai-governance.html">
-            <div class="card-media"><img src="assets/work/bdi513-slide-1.jpg" alt="Title slide: AI disclosure and governance at JPMorgan Chase, a peer comparison for the Board" loading="lazy" width="1600" height="900"></div>
-            <div class="card-body">
-              <p class="tag">AI governance · BDI 513</p>
-              <h3>AI Disclosure and Governance at JPMorgan Chase</h3>
-              <p>Comparing how four large U.S. banks disclose AI risk, and proposing a validation KPI for JPMorgan's Board.</p>
-              <span class="more">Read the case study →</span>
-            </div>
-          </a>
           <a class="card" href="work/awg-private-label-pricing.html">
             <div class="card-media stat" aria-hidden="true">
               <strong>3 questions</strong>
@@ -86,6 +89,20 @@
               <p class="tag">Pricing analytics · Client project · BADM 550</p>
               <h3>Private-Label Pricing for a Grocery Wholesaler</h3>
               <p>As team lead, I worked with three classmates on how AWG prices its Best Choice products in beverages and breakfast foods.</p>
+              <span class="more">Read the case study →</span>
+            </div>
+          </a>
+          </div>
+        </div>
+        <div class="group" id="strategy">
+          <div class="group-head"><h3>Business strategy &amp; research</h3><p>Studying companies, industries and people to support decisions.</p></div>
+          <div class="grid">
+          <a class="card" href="work/jpmorgan-ai-governance.html">
+            <div class="card-media"><img src="assets/work/bdi513-slide-1.jpg" alt="Title slide: AI disclosure and governance at JPMorgan Chase, a peer comparison for the Board" loading="lazy" width="1600" height="900"></div>
+            <div class="card-body">
+              <p class="tag">AI governance · BDI 513</p>
+              <h3>AI Disclosure and Governance at JPMorgan Chase</h3>
+              <p>Comparing how four large U.S. banks disclose AI risk, and proposing a validation KPI for JPMorgan's Board.</p>
               <span class="more">Read the case study →</span>
             </div>
           </a>
@@ -113,6 +130,11 @@
               <span class="more">Read the summary →</span>
             </div>
           </a>
+          </div>
+        </div>
+        <div class="group" id="beyond">
+          <div class="group-head"><h3>Leadership &amp; photography</h3><p>Outside the classroom.</p></div>
+          <div class="grid">
           <a class="card" href="work/department-basketball.html">
             <div class="card-media stat warm" aria-hidden="true">
               <strong>2nd &amp; 4th</strong>
@@ -134,7 +156,9 @@
               <span class="more">View the gallery →</span>
             </div>
           </a>
+          </div>
         </div>
+      </div>
       </div>
     </section>
 
